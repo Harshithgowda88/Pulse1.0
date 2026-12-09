@@ -1,0 +1,609 @@
+{
+  "drivers": {
+    "dr_1793927966844_v435f": {
+      "id": "dr_1793927966844_v435f",
+      "userId": "user_dr_1793927966844_v435f",
+      "fullName": "Test Medic Sarah Connor",
+      "vehicleNumber": "AMB-TEST-01",
+      "phoneNumber": "+15559922",
+      "approvalStatus": "approved",
+      "submissionTime": "2026-11-06T01:19:26.844Z",
+      "currentLocation": {
+        "lat": 37.7749,
+        "lng": -122.4194,
+        "accuracy": 10,
+        "lastUpdated": "2026-11-06T01:19:26.844Z"
+      },
+      "decisionTime": "2026-11-06T01:19:27.025Z",
+      "decidedByAdminId": "admin-1"
+    },
+    "dr_1793928110250_tmfg8": {
+      "id": "dr_1793928110250_tmfg8",
+      "userId": "user_dr_1793928110250_tmfg8",
+      "fullName": "Jhonny",
+      "vehicleNumber": "KA-01-AC-4559",
+      "phoneNumber": "123456789",
+      "approvalStatus": "approved",
+      "submissionTime": "2026-11-06T01:21:50.250Z",
+      "currentLocation": {
+        "lat": 12.7618914,
+        "lng": 77.4107684,
+        "accuracy": 212,
+        "isManual": false,
+        "lastUpdated": "2026-11-06T02:12:18.676Z"
+      },
+      "decisionTime": "2026-11-06T01:22:06.921Z",
+      "decidedByAdminId": "admin-1"
+    },
+    "dr_1796809022336_kyedf": {
+      "id": "dr_1796809022336_kyedf",
+      "userId": "user_dr_1796809022336_kyedf",
+      "fullName": "Test Medic Sarah Connor",
+      "vehicleNumber": "AMB-1567",
+      "phoneNumber": "",
+      "approvalStatus": "approved",
+      "submissionTime": "2026-12-09T09:37:02.336Z",
+      "decisionTime": "2026-12-09T09:37:02.336Z",
+      "currentLocation": {
+        "lat": 37.7749,
+        "lng": -122.4194,
+        "accuracy": 10,
+        "lastUpdated": "2026-12-09T09:37:02.336Z"
+      }
+    }
+  },
+  "hospitals": {
+    "hosp_1793927964199_2t2h6": {
+      "id": "hosp_1793927964199_2t2h6",
+      "userId": "user_hosp_1793927964199_2t2h6",
+      "hospitalName": "Hospital A - Apex Trauma Center",
+      "identificationNumber": "9900000001",
+      "contactPhone": "+1-555-0101",
+      "email": "hospital-a@pulse.local",
+      "passwordHash": "$2b$10$vS3vkXBpW81WTlmQhOJh7OdKqVzpaIeoYR8KVNIb52nX/pS6SQX3u",
+      "fullAddress": "100 Medical Plaza, District 1",
+      "location": {
+        "lat": 37.7749,
+        "lng": -122.4194,
+        "originalLink": "",
+        "confirmedAt": "2026-11-06T01:19:24.304Z"
+      },
+      "departments": [
+        "Emergency medicine",
+        "Cardiology",
+        "Orthopaedics",
+        "Neurology",
+        "General surgery"
+      ],
+      "facilities": [
+        "CT scan",
+        "MRI",
+        "ECG",
+        "X-ray",
+        "ICU",
+        "Operation theatre",
+        "24-hour emergency care"
+      ],
+      "emergencyHours": "24/7 All Days",
+      "is24HourEmergency": true,
+      "shortDescription": "Level 1 Trauma Center with 24/7 Cardiology catheterization lab and Orthopedics department.",
+      "supportingDocName": "Hospital_Accreditation_Proof.pdf",
+      "approvalStatus": "approved",
+      "submissionTime": "2026-11-06T01:19:24.304Z",
+      "decisionTime": "2026-11-06T01:19:26.447Z",
+      "decidedByAdminId": "admin-1"
+    },
+    "hosp_1793927966187_1ibnz": {
+      "id": "hosp_1793927966187_1ibnz",
+      "userId": "user_hosp_1793927966187_1ibnz",
+      "hospitalName": "Hospital B - St. Jude Community Clinic",
+      "identificationNumber": "9900000002",
+      "contactPhone": "+1-555-0102",
+      "email": "hospital-b@pulse.local",
+      "passwordHash": "$2b$10$.yrzpPNWLRSnSNELLKMYFueka0evZP6C7Ny7x.Izeb8engajBqFaK",
+      "fullAddress": "800 Valley Road, District 2",
+      "location": {
+        "lat": 37.788,
+        "lng": -122.4075,
+        "originalLink": "",
+        "confirmedAt": "2026-11-06T01:19:26.284Z"
+      },
+      "departments": [
+        "General medicine",
+        "Paediatrics"
+      ],
+      "facilities": [
+        "X-ray",
+        "Laboratory testing"
+      ],
+      "emergencyHours": "08:00 - 20:00",
+      "is24HourEmergency": false,
+      "shortDescription": "",
+      "supportingDocName": "Hospital_Accreditation_Proof.pdf",
+      "approvalStatus": "approved",
+      "submissionTime": "2026-11-06T01:19:26.284Z",
+      "decisionTime": "2026-11-06T01:19:26.640Z",
+      "decidedByAdminId": "admin-1"
+    },
+    "hosp_1793931146890_ekzt0": {
+      "id": "hosp_1793931146890_ekzt0",
+      "userId": "user_hosp_1793931146890_ekzt0",
+      "hospitalName": "Manipal Emergency Care",
+      "identificationNumber": "1234567890",
+      "contactPhone": "+91-98765-43210",
+      "email": "manipal@hospital.test",
+      "passwordHash": "$2b$10$i42h/Ay6vRAs7G9dbyfnQOjASYsgX/pRc5V85idGEjhtr1iAGVmwy",
+      "fullAddress": "Ambulance Entrance GPS: 12.97160, 77.59460",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946,
+        "originalLink": "https://maps.google.com/?q=12.9716,77.5946",
+        "confirmedAt": "2026-11-06T02:12:27.008Z"
+      },
+      "departments": [
+        "Cardiology",
+        "Orthopaedics",
+        "Emergency medicine"
+      ],
+      "facilities": [
+        "ICU",
+        "CT scan",
+        "ECG",
+        "X-ray",
+        "24-hour emergency care"
+      ],
+      "emergencyHours": "24/7 Emergency Care",
+      "is24HourEmergency": true,
+      "shortDescription": "Comprehensive cardiology and orthopaedic trauma care center.",
+      "supportingDocName": "Hospital_Accreditation_Proof.pdf",
+      "approvalStatus": "approved",
+      "submissionTime": "2026-11-06T02:12:27.009Z",
+      "decisionTime": "2026-11-06T02:20:00.000Z",
+      "decidedByAdminId": "admin-1"
+    },
+    "hosp_1796809021572_ie434": {
+      "id": "hosp_1796809021572_ie434",
+      "userId": "user_hosp_1796809021572_ie434",
+      "hospitalName": "Hospital A - Apex Trauma Center (9021567)",
+      "identificationNumber": "",
+      "contactPhone": "",
+      "email": "",
+      "passwordHash": "",
+      "fullAddress": "100 Medical Plaza, District 1",
+      "location": {
+        "lat": 37.7749,
+        "lng": -122.4194,
+        "originalLink": "",
+        "confirmedAt": "2026-12-09T09:37:01.572Z"
+      },
+      "departments": [
+        "Emergency medicine",
+        "Cardiology",
+        "Orthopaedics",
+        "ICU"
+      ],
+      "facilities": [
+        "CT scan",
+        "MRI",
+        "ECG",
+        "Operation theatre",
+        "24-hour emergency care"
+      ],
+      "emergencyHours": "24/7 Emergency Care",
+      "is24HourEmergency": true,
+      "shortDescription": "",
+      "supportingDocName": "",
+      "approvalStatus": "approved",
+      "submissionTime": "2026-12-09T09:37:01.572Z",
+      "decisionTime": "2026-12-09T09:37:01.572Z"
+    },
+    "hosp_1796809021635_m7ftl": {
+      "id": "hosp_1796809021635_m7ftl",
+      "userId": "user_hosp_1796809021635_m7ftl",
+      "hospitalName": "Hospital B - St. Jude Community Clinic (9021567)",
+      "identificationNumber": "",
+      "contactPhone": "",
+      "email": "",
+      "passwordHash": "",
+      "fullAddress": "800 Valley Road, District 2",
+      "location": {
+        "lat": 37.788,
+        "lng": -122.4075,
+        "originalLink": "",
+        "confirmedAt": "2026-12-09T09:37:01.635Z"
+      },
+      "departments": [
+        "General medicine",
+        "Paediatrics"
+      ],
+      "facilities": [
+        "X-ray",
+        "Laboratory testing"
+      ],
+      "emergencyHours": "Standard Emergency Hours",
+      "is24HourEmergency": false,
+      "shortDescription": "",
+      "supportingDocName": "",
+      "approvalStatus": "approved",
+      "submissionTime": "2026-12-09T09:37:01.635Z",
+      "decisionTime": "2026-12-09T09:37:01.635Z"
+    }
+  },
+  "journeys": {
+    "jrn_1796809024040_3dbmk": {
+      "id": "jrn_1796809024040_3dbmk",
+      "driverId": "dr_1796809022336_kyedf",
+      "hospitalId": "hosp_1796809021572_ie434",
+      "driverName": "Test Medic Sarah Connor",
+      "vehicleNumber": "AMB-1567",
+      "driverPhone": "",
+      "originLat": 37.765,
+      "originLng": -122.43,
+      "destinationLat": 37.7749,
+      "destinationLng": -122.4194,
+      "status": "active",
+      "roadDistanceKm": 1.5,
+      "remainingDurationMinutes": 8,
+      "estimatedArrivalTime": "2026-12-09T09:45:04.279Z",
+      "estimateLastUpdated": "2026-12-09T09:37:04.279Z",
+      "routeGeometry": [
+        [
+          37.765009,
+          -122.429849
+        ],
+        [
+          37.766002,
+          -122.429944
+        ],
+        [
+          37.76607,
+          -122.429951
+        ],
+        [
+          37.7661,
+          -122.429472
+        ],
+        [
+          37.766131,
+          -122.428963
+        ],
+        [
+          37.766135,
+          -122.428901
+        ],
+        [
+          37.766136,
+          -122.42886
+        ],
+        [
+          37.766138,
+          -122.428841
+        ],
+        [
+          37.766139,
+          -122.428823
+        ],
+        [
+          37.766142,
+          -122.428773
+        ],
+        [
+          37.766211,
+          -122.42878
+        ],
+        [
+          37.766603,
+          -122.428818
+        ],
+        [
+          37.766847,
+          -122.42882
+        ],
+        [
+          37.767299,
+          -122.428864
+        ],
+        [
+          37.767381,
+          -122.428874
+        ],
+        [
+          37.76747,
+          -122.428886
+        ],
+        [
+          37.767717,
+          -122.428574
+        ],
+        [
+          37.767768,
+          -122.428507
+        ],
+        [
+          37.768297,
+          -122.427849
+        ],
+        [
+          37.76856,
+          -122.427519
+        ],
+        [
+          37.76876,
+          -122.427317
+        ],
+        [
+          37.768907,
+          -122.427131
+        ],
+        [
+          37.768933,
+          -122.427092
+        ],
+        [
+          37.769028,
+          -122.426906
+        ],
+        [
+          37.769173,
+          -122.426729
+        ],
+        [
+          37.769216,
+          -122.426677
+        ],
+        [
+          37.769282,
+          -122.426598
+        ],
+        [
+          37.769357,
+          -122.426506
+        ],
+        [
+          37.76965,
+          -122.426132
+        ],
+        [
+          37.769728,
+          -122.426035
+        ],
+        [
+          37.769764,
+          -122.425991
+        ],
+        [
+          37.769844,
+          -122.425885
+        ],
+        [
+          37.770169,
+          -122.425473
+        ],
+        [
+          37.770316,
+          -122.425341
+        ],
+        [
+          37.77037,
+          -122.425289
+        ],
+        [
+          37.77041,
+          -122.425244
+        ],
+        [
+          37.770571,
+          -122.425037
+        ],
+        [
+          37.770615,
+          -122.424981
+        ],
+        [
+          37.770685,
+          -122.424893
+        ],
+        [
+          37.770746,
+          -122.424817
+        ],
+        [
+          37.770793,
+          -122.424753
+        ],
+        [
+          37.77081,
+          -122.424716
+        ],
+        [
+          37.770896,
+          -122.424577
+        ],
+        [
+          37.771274,
+          -122.424075
+        ],
+        [
+          37.771324,
+          -122.424011
+        ],
+        [
+          37.771535,
+          -122.423745
+        ],
+        [
+          37.771719,
+          -122.423525
+        ],
+        [
+          37.771745,
+          -122.423492
+        ],
+        [
+          37.771803,
+          -122.423411
+        ],
+        [
+          37.771866,
+          -122.423325
+        ],
+        [
+          37.771925,
+          -122.423248
+        ],
+        [
+          37.771954,
+          -122.42321
+        ],
+        [
+          37.772088,
+          -122.423035
+        ],
+        [
+          37.772256,
+          -122.422818
+        ],
+        [
+          37.772398,
+          -122.422636
+        ],
+        [
+          37.772516,
+          -122.422453
+        ],
+        [
+          37.772773,
+          -122.422127
+        ],
+        [
+          37.772899,
+          -122.421966
+        ],
+        [
+          37.772963,
+          -122.421919
+        ],
+        [
+          37.773012,
+          -122.421886
+        ],
+        [
+          37.773034,
+          -122.421872
+        ],
+        [
+          37.77309,
+          -122.421802
+        ],
+        [
+          37.773533,
+          -122.421243
+        ],
+        [
+          37.773936,
+          -122.420723
+        ],
+        [
+          37.773999,
+          -122.420644
+        ],
+        [
+          37.774109,
+          -122.420505
+        ],
+        [
+          37.774339,
+          -122.420238
+        ],
+        [
+          37.774408,
+          -122.420143
+        ],
+        [
+          37.774614,
+          -122.419869
+        ],
+        [
+          37.774861,
+          -122.419546
+        ],
+        [
+          37.774896,
+          -122.419502
+        ],
+        [
+          37.774925,
+          -122.419466
+        ],
+        [
+          37.774939,
+          -122.419449
+        ]
+      ],
+      "createdAt": "2026-12-09T09:37:04.040Z",
+      "updatedAt": "2026-12-09T09:37:04.279Z"
+    }
+  },
+  "notifications": {
+    "notif_1796809024075_rn8g0": {
+      "id": "notif_1796809024075_rn8g0",
+      "journeyId": "jrn_1796809024040_3dbmk",
+      "driverAccountId": "dr_1796809022336_kyedf",
+      "destinationHospitalId": "hosp_1796809021572_ie434",
+      "driverName": "Test Medic Sarah Connor",
+      "vehicleNumber": "AMB-1567",
+      "contactNumber": "",
+      "reportedEmergency": "Trauma Code Red: Multi-vehicle collision, suspected internal haemorrhage.",
+      "availableEta": "2026-12-09T09:45:04.279Z",
+      "remainingDurationMinutes": 8,
+      "timeSent": "2026-12-09T09:37:04.076Z",
+      "lastUpdated": "2026-12-09T09:37:04.279Z",
+      "isRead": false,
+      "clientRequestId": "req_test_1796809024053"
+    }
+  },
+  "warningBoardEvents": [
+    {
+      "id": "event_1796809024391_s0gd",
+      "boardId": "HW-VIRTUAL-SIGNAL-A",
+      "journeyId": "jrn_1796809024040_3dbmk",
+      "signalId": "sig_junction_castro",
+      "action": "CLEAR",
+      "message": "ALL CLEAR - NORMAL TRAFFIC RESTORED",
+      "timestamp": "2026-12-09T09:37:04.391Z",
+      "direction": "Northbound Emergency Corridor",
+      "acknowledged": true
+    },
+    {
+      "id": "event_1796809024303_0b3l",
+      "boardId": "HW-VIRTUAL-SIGNAL-A",
+      "journeyId": "jrn_1796809024040_3dbmk",
+      "signalId": "sig_junction_castro",
+      "action": "ACTIVATE",
+      "message": "EMERGENCY AMBULANCE APPROACHING - YIELD RIGHT OF WAY",
+      "timestamp": "2026-12-09T09:37:04.303Z",
+      "direction": "Northbound Emergency Corridor",
+      "acknowledged": true
+    },
+    {
+      "id": "event_1793930747412_1x0s",
+      "boardId": "VIRTUAL_BOARD_Signal_A",
+      "journeyId": "jrn_demo_sim",
+      "signalId": "alt_sig_demo_1",
+      "action": "ACTIVATE",
+      "message": "EMERGENCY AMBULANCE APPROACHING - YIELD RIGHT OF WAY",
+      "timestamp": "2026-11-06T02:05:47.412Z",
+      "direction": "Northbound Emergency Corridor",
+      "acknowledged": true
+    }
+  ],
+  "admins": {
+    "admin-1": {
+      "id": "admin-1",
+      "email": "admin@pulse.local",
+      "passwordHash": "$2b$10$51LdybpK/Jv0P8kbfXuJ/eEOuw7tbOKLZ7hGSkbWhRfJ/cqS/6R.G",
+      "name": "Pulse System Administrator",
+      "role": "admin"
+    }
+  }
+}
